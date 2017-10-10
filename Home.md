@@ -2,7 +2,7 @@
 
 The Integrated Toolkit for Extensible and Reproducible Neuroscience (intern) is a Python 2/3 module that enables big-data neuroscience. Currently, it provides an interface to the Boss API and Dvid API. In the future it will provide interfaces to other neuroscience databases like Google BrainMaps. 
 
-![internImagesetup](intern/Screen Shot 2017-10-10 at 4.36.26 PM.png)
+![internImage](intern/intern-scheme.png)
 
 intern aims to moves toward a universal data access toolbar large-scale neuroscience data. We have taken the first step by extending remote capability to Dvid and Boss data storages to enable scalable and sharable science. 
 
