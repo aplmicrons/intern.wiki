@@ -7,3 +7,7 @@ In `intern`’s latest expansion, we have added DVID communication functionality
 ![](https://github.com/aplmicrons/intern/blob/master/Screen%20Shot%202017-10-26%20at%202.11.53%20AM.png)
 
 `intern` aims to moves toward a universal data access toolbar large-scale neuroscience data. We have taken the first step by extending remote capability to Dvid and Boss data storages to enable scalable and sharable science.
+
+It is important to note, that not all of the steps presented on the wiki are necessary to use intern to access DVID data. If you have the current API from which a DVID server is operating, you may use in the in any of the get_cutout or create_cutoutout fiction would:
+
+If you do not have access to a DVID server you can use Docker to make a local version of it which you can then access using intern. 
