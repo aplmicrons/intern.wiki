@@ -1,0 +1,3 @@
+Intern allows for DVID specific functionality to perform actions such as creating new repositories, merge annotations and resolve merge conflicts. Below are some of the functions that can only be applied to the DVID repositories from intern. These functions can be found here: https://github.com/aplmicrons/intern/blob/master/intern/remote/dvid/remote.py with a list of Arguments and argument types. 
+
+NEED TO ADD SAMPLE CODE. Currently in https://github.com/aplmicrons/intern/blob/master/sample_code
