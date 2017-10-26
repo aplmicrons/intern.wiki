@@ -1,8 +1,10 @@
-### Setting Up a Local DVID server:
+### Requirements:
 
 Before you can run your personal local version of DVID you must make sure you have installed Docker:
 * Windows: https://www.docker.com/docker-windows 
 * MAC: https://www.docker.com/docker-mac
+
+### Local empty DVID server using docker:
 
 DVID allows you to spin up your own DVID local server from within a docker container. From your terminal, you can do the following:
 
@@ -12,6 +14,8 @@ DVID allows you to spin up your own DVID local server from within a docker conta
 These commands will create an empty DVID database.
 
 On linux, DVID can be accessed at 127.0.0.1:< PORT >. For Mac and Windows, DVID is available at the virtual machine address with the specified port. For convenience, the dvid-console is installed with dvid.
+
+### Running a local DVID server with public data from docker:
 
 If you want to spin up a server with some public data you can execute the following:
 
