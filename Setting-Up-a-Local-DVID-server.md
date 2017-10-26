@@ -8,8 +8,10 @@ Before you can run your personal local version of DVID you must make sure you ha
 
 DVID allows you to spin up your own DVID local server from within a docker container. From your terminal, you can do the following:
 
-`% docker pull flyem/dvid
-% docker run --volumes-from <OPT:VOLUME> -p <PORT>:8000 -it flyem/dvid`
+```
+% docker pull flyem/dvid
+% docker run --volumes-from <OPT:VOLUME> -p <PORT>:8000 -it flyem/dvid
+```
 
 These commands will create an empty DVID database.
 
@@ -19,8 +21,10 @@ On linux, DVID can be accessed at 127.0.0.1:< PORT >. For Mac and Windows, DVID 
 
 If you want to spin up a server with some public data you can execute the following:
 
-`% docker pull flyem/dvid-fib25db
+```
+% docker pull flyem/dvid-fib25db
 % docker run --name fib25db -d flyem/dvid-fib25db
-% docker run --volumes-from fib25db -p 8000:8000 -it flyem/dvid`
+% docker run --volumes-from fib25db -p 8000:8000 -it flyem/dvid
+```
 
 This will create a server in https://localhost:8000 
