@@ -14,7 +14,6 @@ import numpy as np
 In the example below, we first download data stored on a DVID local store using intern:
 
 ```
-DVID Data fetch:
 dvid = DVIDRemote({
 	"protocol": "http",
 	"host": "localhost:8000",
@@ -28,6 +27,13 @@ volumeD = dvid.get_cutout(
 NOTICE: In this case we are accessing data from a local server created as instructed in section: ”Setting up a local DVID server”. If you are accessing data from another host, then make sure replace “localhost:8000” with the known API. 
 
 volumeD is a 3-dimensional numpy array which we can now upload to the BOSS:
+
+```
+boss = BossRemote({
+	"protocol": "http",
+	"host": "api",
+	})
+
 
 Create or get a channel to write to
 
@@ -65,6 +71,6 @@ data = data.astype(numpy.uint16)
 
 Upload the cutout to the channel.
 ```
-rmt.create_cutout(chan_actual, 0, x_rng, y_rng, z_rng, data)
+boss.create_cutout(chan_actual, 0, x_rng, y_rng, z_rng, data)
 Once uploaded, we can add annotations to the data and re-upload to BOSS. More information can be found here: https://github.com/jhuapl-boss/intern/blob/master/examples/cutout_ex.py
 ```
