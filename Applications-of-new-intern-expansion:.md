@@ -33,7 +33,7 @@ boss = BossRemote({
 	"protocol": "http",
 	"host": "api",
 	})
-
+```
 
 Create or get a channel to write to
 
