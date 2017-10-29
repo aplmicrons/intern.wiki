@@ -20,7 +20,7 @@ dvid = DVIDRemote({
 	})
 volumeD = dvid.get_cutout(
 	dvid.get_channel("UUID","grayscale"),
-	[2300,4600],[2300,4600],[1380,1390]
+	[xstart,xstop],[ystart,ystop],[zstart,zstop]
 	)
 ```
 
