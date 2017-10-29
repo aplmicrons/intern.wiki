@@ -1,3 +1,4 @@
+```
 boss = BossRemote({
     "protocol": "https",
     "host": "api",
@@ -7,3 +8,4 @@ volumeB = boss.get_cutout(
     boss.get_channel("channel", "collection", "experiment"), resolution,
     [xstart, xstop], [ystart, ystop], [zstart, zstop],
 )
+```
