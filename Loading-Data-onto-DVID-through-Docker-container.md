@@ -84,7 +84,7 @@ We POST a JSON message to the *labels* sync endpoint telling that data instance 
 
     {"sync": "some-instance,another-instance,last-instance"}
 
-## Loading Label Data
+### Loading Label Data
 
 Label data is commonly ingested from a series of RGBA-encoded images.  An example:
 ```
