@@ -9,21 +9,12 @@ Using docker you can create a new repo:
 % docker exec CONTAINER_NAME dvid repos new Dataset1 "Dataset for testing DVID use"
 ```
 
-Now we can create the dataset:
-```
-% docker exec CONTAINER_NAME new DATASET_NAME "Dataset note"
-```
-An example of its use would be:
-```
-% docker exec pensive_lama new DummyData "Testing data files"
-```
-
 ### Creating a new data space for a repository:
 
 Now you can create a an instance of a supported data type for the new repo:
 
 ```
-% docker exec CONTAINER_NAME dvid repo UUID new uint8blk INSTANCE_NAME
+% docker exec CONTAINER_NAME dvid repo UUID new datatype INSTANCE_NAME
 ```
 An example of its use would be:
 ```
