@@ -29,7 +29,7 @@ If you want to spin up a server with some public data you can execute the follow
 
 This will create a server in https://localhost:8000 
 
-###Running a local DVID server with public data with visible host file:
+### Running a local DVID server with public data with visible host file:
 
 If you wish to load data from a host file onto the dvid repositories you create then you must run your docker container with a mounted host file like so:
 
