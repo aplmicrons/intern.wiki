@@ -5,7 +5,11 @@ Once the docker container is running and mounted with the desired data file, the
 One DVID server can manage different repositories (repos), each of which correspond to a set of possibly versioned data in a consistent coordinate system. We think of a repo as all the data associated with a particular alignment of images. If the underlying image data is changed dramatically, e.g., through realignment, warping, etc, it should be given a separate repo. We create a new repo like so:
 
 Using docker you can create a new repo:
+```
+% docker exec CONTAINER_NAME dvid repos new Dataset1 "Dataset for testing DVID use"
+```
 
+Now we can create the dataset:
 ```
 % docker exec CONTAINER_NAME new DATASET_NAME "Dataset note"
 ```
