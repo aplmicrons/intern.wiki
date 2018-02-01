@@ -44,3 +44,11 @@ Note the offset shows the initial (x,y,z) coordinate in the created space to whi
 The dvid load command currently supports .png .tif and .jpeg type data. 
 
 You can view all your loaded data on your local port and visualize the data using DVID's imagetile tool.
+
+### Deleting a data instance
+
+You've grown tired of this data and want to delete it from your DVID server.  You can do this via the following command:
+
+    % dvid repo c7 delete grayscale
+
+Deletions are asynchronous so while it the command returns immediately and you will no longer be able to see the data instance on the web console, the actual deletion of key-value pairs may take some time depending on the size of the data instance.
