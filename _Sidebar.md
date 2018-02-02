@@ -1,7 +1,7 @@
 **Table of Contents:**
    * [Overview](https://github.com/aplmicrons/intern/wiki)
-   * [Docker Local DVID Server Install](https://github.com/aplmicrons/intern/wiki/Setting-Up-a-Local-DVID-server)
    * [Dvid Binary Install](https://github.com/aplmicrons/intern/wiki/DVID-Binary-Install)
+   * [Docker Local DVID Server Install](https://github.com/aplmicrons/intern/wiki/Setting-Up-a-Local-DVID-server)
    * [Loading Data onto Dvid through Docker](https://github.com/aplmicrons/intern/wiki/Loading-Data-onto-DVID-through-Docker-container)
    * [DVID specific intern functionality](https://github.com/aplmicrons/intern/wiki/intern-DVID-specific-functionality)
    * [Applications of new intern expansion](https://github.com/aplmicrons/intern/wiki/Applications-of-new-intern-expansion:)
