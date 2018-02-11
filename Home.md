@@ -4,7 +4,7 @@ The Integrated Toolkit for Extensible and Reproducible Neuroscience (`intern`) i
 
 In `intern`’s latest expansion, we have added DVID communication functionality. You can read more about Janelia’s DVID here: https://github.com/janelia-flyem/dvid. `intern` now allows you to communicate easily with BOSS and DVID to store data as you need it on either database, download it, annotate it and re-upload it to either of the storage databases. 
 
-![](https://github.com/aplmicrons/intern/blob/master/Screen%Shot%2018-02-10%at%11.20.44%PM.png)
+![](https://github.com/aplmicrons/intern/blob/master/Screen%20Shot%202018-02-10%20at%2011.20.44%20PM.png)
 
 `intern` aims to moves toward a universal data access toolbar large-scale neuroscience data. We have taken the first step by extending remote capability to Dvid and Boss data storages to enable scalable and sharable science.
 
